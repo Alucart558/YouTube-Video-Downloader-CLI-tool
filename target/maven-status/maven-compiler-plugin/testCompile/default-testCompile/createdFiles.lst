@@ -1,0 +1,3 @@
+com\youtube\downloader\domain\model\DownloadStatusTest.class
+com\youtube\downloader\application\usecase\DownloadVideoUseCaseTest.class
+com\youtube\downloader\domain\model\VideoUrlTest.class

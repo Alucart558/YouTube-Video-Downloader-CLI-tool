@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\dawib\\IdeaProjects\\YouTube-Video-Downloader-CLI-tool\\logs\\.c49b42adddbbe84c0741b5695da856882f4ad65b-audit.json",
+    "files": [
+        {
+            "date": 1780675504443,
+            "name": "C:\\Users\\dawib\\IdeaProjects\\YouTube-Video-Downloader-CLI-tool\\logs\\mcp-puppeteer-2026-06-05.log",
+            "hash": "99f246313043eb3b9621a03d81b6efb0a4bef7dba866d5c21b83f3a2235bad77"
+        }
+    ],
+    "hashType": "sha256"
+}
