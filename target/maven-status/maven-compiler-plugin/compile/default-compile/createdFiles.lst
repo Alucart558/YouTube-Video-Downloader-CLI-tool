@@ -1,5 +1,6 @@
 com\youtube\downloader\domain\model\DownloadStatus.class
 com\youtube\downloader\domain\model\AudioFormat.class
+com\youtube\downloader\infrastructure\adapter\YtDlpAdapter.class
 com\youtube\downloader\application\port\VideoDownloaderPort.class
 com\youtube\downloader\domain\model\DownloadRequest.class
 com\youtube\downloader\domain\model\DownloadStatus$State.class

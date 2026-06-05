@@ -5,3 +5,4 @@ C:\Users\dawib\IdeaProjects\YouTube-Video-Downloader-CLI-tool\src\main\java\com\
 C:\Users\dawib\IdeaProjects\YouTube-Video-Downloader-CLI-tool\src\main\java\com\youtube\downloader\domain\model\DownloadRequest.java
 C:\Users\dawib\IdeaProjects\YouTube-Video-Downloader-CLI-tool\src\main\java\com\youtube\downloader\domain\model\DownloadStatus.java
 C:\Users\dawib\IdeaProjects\YouTube-Video-Downloader-CLI-tool\src\main\java\com\youtube\downloader\domain\model\VideoUrl.java
+C:\Users\dawib\IdeaProjects\YouTube-Video-Downloader-CLI-tool\src\main\java\com\youtube\downloader\infrastructure\adapter\YtDlpAdapter.java
