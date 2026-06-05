@@ -3,3 +3,5 @@ C:\Users\dawib\IdeaProjects\YouTube-Video-Downloader-CLI-tool\src\test\java\com\
 C:\Users\dawib\IdeaProjects\YouTube-Video-Downloader-CLI-tool\src\test\java\com\youtube\downloader\domain\model\VideoUrlTest.java
 C:\Users\dawib\IdeaProjects\YouTube-Video-Downloader-CLI-tool\src\test\java\com\youtube\downloader\infrastructure\adapter\ProgressParserTest.java
 C:\Users\dawib\IdeaProjects\YouTube-Video-Downloader-CLI-tool\src\test\java\com\youtube\downloader\infrastructure\adapter\YtDlpAdapterTest.java
+C:\Users\dawib\IdeaProjects\YouTube-Video-Downloader-CLI-tool\src\test\java\com\youtube\downloader\presentation\cli\ConsoleUITest.java
+C:\Users\dawib\IdeaProjects\YouTube-Video-Downloader-CLI-tool\src\test\java\com\youtube\downloader\presentation\cli\DownloadCommandTest.java
